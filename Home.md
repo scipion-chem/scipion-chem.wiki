@@ -6,7 +6,7 @@ Base Scipion plugin defining objects and protocols for CHEMoinformatics and virt
 ***
 
 ## External software
-External software currently installed by scipion-chem:
+External software currently installed by this plugin:
 
 * [OpenBabel](https://github.com/openbabel/openbabel) and [RDKit](https://github.com/rdkit/rdkit): the main small molecule handlers and converters.
 * [MGLTools](https://ccsb.scripps.edu/mgltools/): additional utils for small molecules, docking, ... (includes AutoDockTools).
