@@ -9,7 +9,7 @@ Base Scipion plugin defining objects and protocols for CHEMoinformatics and virt
 External software currently installed by this plugin:
 
 * [OpenBabel](https://github.com/openbabel/openbabel) and [RDKit](https://github.com/rdkit/rdkit): the main small molecule handlers and converters.
-* [MGLTools](https://ccsb.scripps.edu/mgltools/): additional utils for small molecules, docking, ... (includes AutoDockTools).
+* [MGLTools](https://ccsb.scripps.edu/mgltools/): additional utils for small molecules, docking, ... (includes [AutoDockTools](https://autodocksuite.scripps.edu/adt/)).
 * [JChemPaint](https://jchempaint.github.io/): Java program to manually draw small molecules.
 * [PyMol](https://pymol.org/2/): main viewer of Scipion-Chem for small molecules and structures.
 * [VMD](https://www.ks.uiuc.edu/Research/vmd/): secondary viewer of Scipion-Chem for structures and Molecular Dynamics.
