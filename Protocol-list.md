@@ -17,9 +17,9 @@ This plugin contains the following protocols:
 * **Calculate conservation**: Calculates conservation over a set of sequence and adds it into the object.
 * **Define sequence ROIs**: Defines a list of sequence ROIs, each of them from:
 
-        1. A residue or range of residues
-        2. A predefined variant
-        3. One or several mutations
+    1. A residue or range of residues
+    2. A predefined variant
+    3. One or several mutations
 * **Define set of sequences**: Generates a SetOfSequences from AtomStructs, Sequences objects.
 * **Extract sequences ROIs**: Extract SequenceROIs from attributes in a SequenceChem object.
 * **Generates a set of sequence variants**: Generates a set of variants from a sequence and a list of mutations / variants.
