@@ -1,7 +1,7 @@
 # This page is in WIP state
 This plugin contains the following protocols:
 ## General
-* **Add attribute**: Extract the ligand from a complex pdb.
+* **[Add Attribute](https://github.com/scipion-chem/scipion-chem/wiki/Protocol:-Add-attribute)**: Extract the ligand from a complex pdb.
 * **Convert structure format**: Convert a set of input ligands or a protein structure to a specific file format.
 * **Export csv**: Export a set as a csv.
 * **Operate set**: Filter a set by a column value or keep just a few columns.
