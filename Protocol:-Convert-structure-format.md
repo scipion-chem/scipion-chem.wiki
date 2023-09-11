@@ -26,6 +26,17 @@ This protocol extracts the ligand from a complex pdb.
   * Options:
       1. PDB
       2. cif
+* **Convert coordinates file**: [Available when: Input object is of type `Atomic structure`] Convert coordinates file from the MDSystem.
+* **System coordinates output format**: [Available when: Input object is of type `MDSystem` and Convert coordinates file] Output format for the coordinates of the system.
+  * Options:
+      1. PDB
+* **Convert topology file**: [Available when: Input object is of type `MDSystem`] Convert topology file from the MDSystem.
+* **Trajectory output format**: [Available when: Input object is of type `MDSystem` and Convert topology file = `True`] Output format for the topology.
+  * Options:
+      1. PSF
+      2. TOP
+      3. PRMTOP
+* **Convert trajectory file**: [Available when: Input object is of type `MDSystem`] Convert coordinates file from the MDSystem.
 
 ***
 
