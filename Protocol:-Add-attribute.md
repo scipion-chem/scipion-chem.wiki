@@ -30,6 +30,8 @@ This protocol extracts the ligand from a complex pdb.
 This protocol has the following conditions to be able to run:
 * If Input to label is `Items`, all the items inside the input set must have the given `Mapping key`.
 
+***
+
 ## Tests
 This protocol has an integrated test that can be run using the following command:
 
